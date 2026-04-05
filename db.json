@@ -1,0 +1,20 @@
+{
+    "user": [
+        {
+
+        
+        "id": 1,
+        "name": "Eisha",
+        "email": "eisha@gmail.com"
+        }
+
+
+    ] ,
+    "products" : [
+        {
+            "id": 1,
+            "name" : "Necklace",
+            "price" : 1500
+        }
+    ]
+}
